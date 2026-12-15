@@ -1,6 +1,6 @@
 # Compilador C- - Sistema Completo de Análise
 
-**Autores:** Guilherme Fabricio Brito da Rosa, Harisson de Carvalho Alvarenga, Raul Soares de Carvalho
+**Autores:** Guilherme Fabricio Brito da Rosa
 
 ## Visão Geral
 
